@@ -391,6 +391,44 @@ function MediaManagement() {
               <FormGroup
                 advancedSettings={showAdvancedSettings}
                 isAdvanced={true}
+                size={sizes.MEDIUM}
+              >
+                <FormLabel>
+                  {translate('PreferMatroskaBcp47AudioLanguage')}
+                </FormLabel>
+
+                <FormInputGroup
+                  type={inputTypes.CHECK}
+                  name="preferMatroskaBcp47AudioLanguage"
+                  helpText={translate(
+                    'PreferMatroskaBcp47AudioLanguageHelpText'
+                  )}
+                  onChange={handleInputChange}
+                  {...settings.preferMatroskaBcp47AudioLanguage}
+                />
+              </FormGroup>
+
+              {settings.preferMatroskaBcp47AudioLanguage.value ? (
+                <FormGroup
+                  advancedSettings={showAdvancedSettings}
+                  isAdvanced={true}
+                  size={sizes.MEDIUM}
+                >
+                  <FormLabel>{translate('MediaInfoPath')}</FormLabel>
+
+                  <FormInputGroup
+                    type={inputTypes.TEXT}
+                    name="mediaInfoPath"
+                    helpText={translate('MediaInfoPathHelpText')}
+                    onChange={handleInputChange}
+                    {...settings.mediaInfoPath}
+                  />
+                </FormGroup>
+              ) : null}
+
+              <FormGroup
+                advancedSettings={showAdvancedSettings}
+                isAdvanced={true}
               >
                 <FormLabel>
                   {translate('RescanMovieFolderAfterRefresh')}

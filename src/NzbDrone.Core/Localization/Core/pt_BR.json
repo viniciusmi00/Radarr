@@ -2085,5 +2085,9 @@
     "MediaInfoForced": "Forçada",
     "MediaInfoHearingImpaired": "Deficiente auditivo",
     "MediaInfoSubtitlesHeader": "Legendas",
-    "DownloadClientTransmissionSettingsCategoryHelpText": "Adicionar uma categoria específica para o {appName} evita conflitos com downloads não relacionados ao {appName}. O uso de uma categoria é opcional, mas altamente recomendado. O Transmission 4.0 e versões mais recentes aplicam a categoria como uma etiqueta; versões anteriores criam um subdiretório [categoria] no diretório de saída."
+    "DownloadClientTransmissionSettingsCategoryHelpText": "Adicionar uma categoria específica para o {appName} evita conflitos com downloads não relacionados ao {appName}. O uso de uma categoria é opcional, mas altamente recomendado. O Transmission 4.0 e versões mais recentes aplicam a categoria como uma etiqueta; versões anteriores criam um subdiretório [categoria] no diretório de saída.",
+    "MediaInfoPath": "Caminho do MediaInfo",
+    "MediaInfoPathHelpText": "Caminho para o executável do MediaInfo CLI. Deixe em branco para usar o 'mediainfo' a partir do PATH.",
+    "PreferMatroskaBcp47AudioLanguage": "Usar MediaInfo para tags de idioma de áudio regionais (Matroska BCP-47)",
+    "PreferMatroskaBcp47AudioLanguageHelpText": "Usa as tags 'Idioma' de áudio BCP-47 lidas pelo MediaInfo em vez das tags legadas lidas pelo ffprobe. Isso preserva idiomas regionais, como en-US e pt-BR. Requer o MediaInfo instalado no PATH do sistema ou configurado abaixo, em Caminho do MediaInfo. A mídia existente deve ser removida da biblioteca e importada novamente para que as tags de idioma sejam re-escaneadas."
 }

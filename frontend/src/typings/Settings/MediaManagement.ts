@@ -18,4 +18,6 @@ export default interface MediaManagement {
   importExtraFiles: boolean;
   extraFileExtensions: string;
   enableMediaInfo: boolean;
+  preferMatroskaBcp47AudioLanguage: boolean;
+  mediaInfoPath: string;
 }

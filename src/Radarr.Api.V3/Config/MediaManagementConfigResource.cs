@@ -30,6 +30,8 @@ namespace Radarr.Api.V3.Config
         public bool ImportExtraFiles { get; set; }
         public string ExtraFileExtensions { get; set; }
         public bool EnableMediaInfo { get; set; }
+        public bool PreferMatroskaBcp47AudioLanguage { get; set; }
+        public string MediaInfoPath { get; set; }
     }
 
     public static class MediaManagementConfigResourceMapper
@@ -59,7 +61,9 @@ namespace Radarr.Api.V3.Config
                 ScriptImportPath = model.ScriptImportPath,
                 ImportExtraFiles = model.ImportExtraFiles,
                 ExtraFileExtensions = model.ExtraFileExtensions,
-                EnableMediaInfo = model.EnableMediaInfo
+                EnableMediaInfo = model.EnableMediaInfo,
+                PreferMatroskaBcp47AudioLanguage = model.PreferMatroskaBcp47AudioLanguage,
+                MediaInfoPath = model.MediaInfoPath
             };
         }
     }
