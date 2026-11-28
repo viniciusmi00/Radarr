@@ -27,7 +27,7 @@ namespace NzbDrone.Core.MediaFiles.MovieImport.Aggregation.Aggregators.Augmenter
                 return null;
             }
 
-            var ietfLanguages = _matroskaLanguageService.GetAudioLanguageIetf(localMovie.Path);
+            var ietfLanguages = _matroskaLanguageService.GetLanguageIetf(localMovie.Path).Audio;
 
             var audioLanguages = localMovie.MediaInfo.AudioStreams?
                 .Select((stream, index) =>
