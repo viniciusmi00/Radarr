@@ -20,4 +20,5 @@ export default interface MediaManagement {
   enableMediaInfo: boolean;
   preferMatroskaBcp47AudioLanguage: boolean;
   mediaInfoPath: string;
+  localizeAudioLanguageNames: boolean;
 }
