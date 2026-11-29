@@ -32,6 +32,7 @@ namespace Radarr.Api.V3.Config
         public bool EnableMediaInfo { get; set; }
         public bool PreferMatroskaBcp47AudioLanguage { get; set; }
         public string MediaInfoPath { get; set; }
+        public bool LocalizeAudioLanguageNames { get; set; }
     }
 
     public static class MediaManagementConfigResourceMapper
@@ -63,7 +64,8 @@ namespace Radarr.Api.V3.Config
                 ExtraFileExtensions = model.ExtraFileExtensions,
                 EnableMediaInfo = model.EnableMediaInfo,
                 PreferMatroskaBcp47AudioLanguage = model.PreferMatroskaBcp47AudioLanguage,
-                MediaInfoPath = model.MediaInfoPath
+                MediaInfoPath = model.MediaInfoPath,
+                LocalizeAudioLanguageNames = model.LocalizeAudioLanguageNames
             };
         }
     }

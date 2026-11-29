@@ -91,8 +91,16 @@ namespace Radarr.Api.V3.MovieFiles
             var movieFile = _mediaFileService.GetMovie(movieFileResource.Id);
             movieFile.IndexerFlags = (IndexerFlags)movieFileResource.IndexerFlags;
             movieFile.Quality = movieFileResource.Quality;
-            movieFile.Languages = movieFileResource.Languages;
+
+            movieFile.Languages = movieFileResource.Languages?
+                .Where(l => l != null &&
+                            l.Id != Language.Any.Id &&
+                            l.Id != Language.Original.Id)
+                .Select(l => (Language)l.Id)
+                .ToList();
+
             movieFile.Edition = movieFileResource.Edition;
+
             if (movieFileResource.ReleaseGroup != null)
             {
                 movieFile.ReleaseGroup = movieFileResource.ReleaseGroup;
@@ -205,7 +213,12 @@ namespace Radarr.Api.V3.MovieFiles
                 if (resourceMovieFile.Languages != null)
                 {
                     // Don't allow user to set files with 'Any' or 'Original' language
-                    movieFile.Languages = resourceMovieFile.Languages.Where(l => l != null && l != Language.Any && l != Language.Original).ToList();
+                    movieFile.Languages = resourceMovieFile.Languages
+                        .Where(l => l != null &&
+                                    l.Id != Language.Any.Id &&
+                                    l.Id != Language.Original.Id)
+                        .Select(l => (Language)l.Id)
+                        .ToList();
                 }
 
                 if (resourceMovieFile.Quality != null)

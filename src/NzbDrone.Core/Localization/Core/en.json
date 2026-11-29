@@ -1020,6 +1020,8 @@
   "LoadingMovieExtraFilesFailed": "Loading movie extra files failed",
   "LoadingMovieFilesFailed": "Loading movie files failed",
   "Local": "Local",
+  "LocalizeAudioLanguageNames": "Localize Audio Language Names",
+  "LocalizeAudioLanguageNamesHelpText": "Display audio language names using the selected UI language instead of the backend language name. For example, in Brazilian Portuguese UI, show 'Português do Brasil' instead of 'Brazilian Portuguese'.",
   "LocalPath": "Local Path",
   "Location": "Location",
   "LogFiles": "Log Files",
